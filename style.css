@@ -1,0 +1,35 @@
+/* Áp dụng cho tất cả bar trong mọi chart */
+.bar {
+  fill: steelblue;
+  stroke: #333;
+  stroke-width: 1px;
+  rx: 3px;  /* bo góc */
+  ry: 3px;
+  transition: fill 0.3s;
+}
+
+/* Tô nhiều màu cho các bar khác nhau */
+.bar:nth-child(4n+1) { fill: #4e79a7; }
+.bar:nth-child(4n+2) { fill: #f28e2b; }
+.bar:nth-child(4n+3) { fill: #e15759; }
+.bar:nth-child(4n+4) { fill: #76b7b2; }
+
+/* Hover hiệu ứng */
+.bar:hover {
+  fill: orange;
+  cursor: pointer;
+}
+
+/* Tiêu đề chart */
+.chart-title {
+  font-size: 18px;
+  font-weight: bold;
+  text-anchor: middle;
+  fill: #333;
+}
+
+/* Label trên bar */
+.label {
+  font-size: 12px;
+  fill: #000;
+}
